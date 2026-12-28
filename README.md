@@ -1,7 +1,7 @@
 <div align="center">
 
 **Indie developer &amp; musician 🎵**
-Building open-source PlayStation &amp; Xbox tools, homebrew and web experiments — mostly in Python, C# and C++.
+Building open-source PlayStation &amp; Xbox tools and homebrew — mostly in Python, C# and C++.
 
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,cs,cpp,js,html,css,git,linux" alt="Stack"></a>
 
@@ -23,14 +23,6 @@ Building open-source PlayStation &amp; Xbox tools, homebrew and web experiments 
 | PS5 Avatar Picker *(private repo)* | PS5 payload that embeds an avatar gallery and applies a chosen image to a console profile. C source + web UI + Python tools. |
 | PayloadSync *(private repo)* | Portable Windows GUI that keeps PS5 payloads updated on a USB drive from the PLK catalog (SHA-256 verified, atomic replace, FA/EN). |
 | [ps5-payloads](https://github.com/Loopayeh/ps5-payloads) | Fast CDN mirror of PS5 homebrew payloads (upstream: itsPLK payloads-mirror). Files belong to their authors. |
-
-### Web &amp; design
-
-| Project | What it does |
-|---|---|
-| [web-design-concepts](https://github.com/Loopayeh/web-design-concepts) | 4-concept Persian web design portfolio: DAM (café), ARKA (architecture), SHUR (streetwear), DAFTAR (SaaS) — GSAP + Lenis motion. |
-| [royal-tc](https://github.com/Loopayeh/royal-tc) | Royal Training Center — cinematic gym website concept (Persian, GSAP + Lenis). |
-| [noyan-preview](https://github.com/Loopayeh/noyan-preview) | Preview page for Noyan Dental Clinic. |
 
 ## Support
 
