@@ -12,16 +12,16 @@ Building open-source PlayStation &amp; Xbox tools and homebrew — mostly in Pyt
 | Project | What it does |
 |---|---|
 | [PKG Viewer](https://github.com/Loopayeh/pkg-viewer) | View PS2 / PS3 / PS4 / PS5 / Switch / Wii U / Xbox 360 package info: cover art, Title ID, region, firmware, updates, trophies and file icons. |
-| [PKG Sender](https://github.com/Loopayeh/pkg-sender) | Install PS4 / PS5 packages over LAN — pick games on PC, the app finds the console, queues installs and ships its own `pkg-receiver.elf`. |
-| [Xbox Drive Manager](https://github.com/Loopayeh/xbox-drive-manager) | Safe Windows tool for external Xbox drives: legacy GPT CRC repair, Xbox / PC mode switching, MBR + GPT backups, folder-based Setup and built-in auto-update. |
-| [Game Library](https://github.com/Loopayeh/game-library) | PS3 / PS4 / PS5 archive browser with a Graphite web UI: scan drives or folders, covers, health check &amp; repair, safe organize / rename, TXT and PDF export. First public release: [v1.3.1](https://github.com/Loopayeh/game-library/releases/tag/v1.3.1). |
+| [PKG Sender](https://github.com/Loopayeh/pkg-sender) | Install PS4 / PS5 packages over LAN ? pick games on PC, the app finds the console and queues installs. No USB, no manual IP. |
+| [Game Library](https://github.com/Loopayeh/game-library) | Browse your PS3 / PS4 / PS5 game archive: covers, Title ID and format, archive health checks, safe organize / rename, PDF and TXT export. |
+| [Xbox Drive Manager](https://github.com/Loopayeh/xbox-drive-manager) | Safe Windows tool for external Xbox drives: legacy GPT repair, Xbox / PC mode switching and MBR + GPT backups. |
 
 ### Homebrew &amp; tools
 
 | Project | What it does |
 |---|---|
-| PS5 Avatar Picker *(private repo)* | PS5 payload that embeds an avatar gallery and applies a chosen image to a console profile. C source + web UI + Python tools. |
-| PayloadSync *(private repo)* | Portable Windows GUI that keeps PS5 payloads updated on a USB drive from the PLK catalog (SHA-256 verified, atomic replace, FA/EN). |
+| PS5 Avatar Picker *(private repo)* | PS5 payload that embeds an avatar gallery and applies a chosen image to a console profile. |
+| PayloadSync *(private repo)* | Portable Windows app that keeps PS5 payloads on a USB drive up to date from the PLK catalog. |
 | [ps5-payloads](https://github.com/Loopayeh/ps5-payloads) | Fast CDN mirror of PS5 homebrew payloads (upstream: itsPLK payloads-mirror). Files belong to their authors. |
 
 ## Support
