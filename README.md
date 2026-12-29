@@ -14,7 +14,7 @@ Building open-source PlayStation &amp; Xbox tools and homebrew — mostly in Pyt
 | [PKG Viewer](https://github.com/Loopayeh/pkg-viewer) | View PS2 / PS3 / PS4 / PS5 / Switch / Wii U / Xbox 360 package info: cover art, Title ID, region, firmware, updates, trophies and file icons. |
 | [PKG Sender](https://github.com/Loopayeh/pkg-sender) | Install PS4 / PS5 packages over LAN — pick games on PC, the app finds the console, queues installs and ships its own `pkg-receiver.elf`. |
 | [Xbox Drive Manager](https://github.com/Loopayeh/xbox-drive-manager) | Safe Windows tool for external Xbox drives: legacy GPT CRC repair, Xbox / PC mode switching, MBR + GPT backups, folder-based Setup and built-in auto-update. |
-| **Game Library** *(private repo)* | PS3 / PS4 / PS5 archive browser with a Graphite web UI: scan drives or folders, covers, health check &amp; repair, organize / rename, TXT and PDF export. |
+| [Game Library](https://github.com/Loopayeh/game-library) | PS3 / PS4 / PS5 archive browser with a Graphite web UI: scan drives or folders, covers, health check &amp; repair, safe organize / rename, TXT and PDF export. First public release: [v1.3.1](https://github.com/Loopayeh/game-library/releases/tag/v1.3.1). |
 
 ### Homebrew &amp; tools
 
